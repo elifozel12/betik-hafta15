@@ -1,0 +1,26 @@
+import random
+kurban_listesi=[]
+kurtulanlar=[]
+infaz_edilenler=""
+for i in range(6):
+    sec=input('secilecek mahkumun ismini oku')
+    print("{} sahneye cıkarıldı".format(sec))
+silah_patladi=False
+sayac=1 #cunku sayac indis tutmuyor
+r=random.randint(1,6)
+print("banu silahını cıkardı ve rus ruleti icin hazırladı...")
+while silah_patladi==False:
+    if sayac==r:
+        print("boom......{}.kişi öldü.....".format(sayac))
+        silah_patladi=True
+        infaz_edilenler=kurban_listesi[sayac-1]
+    else:
+        print("tıkk ... {}.kisi kurtuldu sıra kiside".format(sayac,sayac+1))
+        kurtulanlar.append(kurban_listesi[sayac-1])
+        sayac=sayac+1 
+
+
+
+
+
+ELİF SULTAN ÖZEL
